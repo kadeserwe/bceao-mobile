@@ -1,0 +1,23 @@
+{
+    "data": [
+        {
+            "pays": "SN",
+            "codeMembre": "SNB000",
+            "nomMembre": "PSP Virtuel SNB000",
+            "nomOfficiel": "Participant virtuel de mariam",
+            "codeBanque": "SN012",
+            "statut": "ACTIVE"
+        },
+        {
+            "pays": "CI",
+            "codeMembre": "CIC000",
+            "nomMembre": "PSP Virtuel EME CIC000",
+            "nomOfficiel": "Participant virtuel de Soro",
+            "statut": "ACTIVE"
+        }
+    ],
+    "meta": {
+        "total": 2,
+        "limit": 2
+    }
+}
