@@ -55,6 +55,9 @@ genhtml coverage/lcov.info -o coverage/html
 
 ## Démarrer le projet
 Spécifier le chemin vers le fichier contenant les variables d'environnement
+flutter run --debug --dart-define-from-file=./env.json
+flutter run --dart-define-from-file=./env.json
 ```sh
 flutter run --dart-define-from-file=chemin_vers_fichier_env/env.json
+
 ```

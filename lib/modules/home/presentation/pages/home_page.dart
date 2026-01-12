@@ -12,6 +12,7 @@ import '../../../security/presentation/bloc/login/login_bloc.dart';
 import '../../../security/presentation/bloc/login/login_state.dart';
 import 'home_bottom_navigation_bar.dart';
 import 'home_tab_compte.dart';
+import 'home_tab_economie.dart';
 import 'home_toolbar_leading.dart';
 
 class HomePage extends StatelessWidget {
@@ -94,8 +95,10 @@ class HomePage extends StatelessWidget {
           child: TabBarView(
             children: [
               HomeTabCompte(),
+
               Icon(Icons.movie),
-              Icon(Icons.games),
+              HomeTabEconomie(),
+              //Icon(Icons.games),
             ],
           ),
         ),

@@ -1,6 +1,6 @@
 import 'dart:io';
 
-import 'package:firebase_crashlytics/firebase_crashlytics.dart';
+//import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
 import 'package:logger/logger.dart';
 
@@ -22,13 +22,13 @@ class AppLogger {
     _defineLevel();
 
     // Pour ne pas polluer les dashboards de crashlytics en mode debug
-    await FirebaseCrashlytics.instance
-        .setCrashlyticsCollectionEnabled(kDebugMode ? false : true);
+   // await FirebaseCrashlytics.instance
+      //  .setCrashlyticsCollectionEnabled(kDebugMode ? false : true);
 
     // Pour écouter sur les erreurs de flutter et les envoyer vers Crashlytics
     // = FirebaseCrashlytics.instance.recordFlutterFatalError;
     FlutterError.onError = (details) {
-      FirebaseCrashlytics.instance.recordFlutterFatalError(details);
+     // FirebaseCrashlytics.instance.recordFlutterFatalError(details);
       FlutterError.presentError(details);
       if (kReleaseMode) exit(1);
     };
@@ -36,7 +36,7 @@ class AppLogger {
     // Transmettre toutes les erreurs asynchrones non détectées
     // qui ne sont pas gérées par le framework Flutter à Crashlytics
     PlatformDispatcher.instance.onError = (error, stack) {
-      FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
+    //  FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
       return true;
     };
   }

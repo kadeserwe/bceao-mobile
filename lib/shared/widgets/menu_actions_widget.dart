@@ -39,7 +39,7 @@ class MenuActionItem {
     this.iconSize,
   });
 
-  final String icon;
+  final String ?icon;
   final double? iconSize;
 
   final String title;
@@ -74,7 +74,7 @@ class MenuActionItem {
       child: Padding(
         padding: const EdgeInsets.all(10),
         child: ImageIcon(
-          AssetImage(icon),
+          AssetImage(icon!),
           color: Theme.of(context).colorScheme.onBackground,
           size: iconSize ?? 30,
         ),

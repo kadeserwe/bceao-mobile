@@ -21,7 +21,7 @@ class LoginForm extends StatelessWidget {
   Widget build(BuildContext context) {
     //
     final formKey = GlobalKey<FormState>();
-
+print('+++++++++++++++Connexion++++++++++++++++++++');
     return Form(
       key: formKey,
       child: BlocConsumer<LoginBloc, LoginState>(
@@ -148,6 +148,7 @@ class LoginForm extends StatelessWidget {
     );
   }
 
+
   /// Show loader or button
   Widget circularContainer(bool done) {
     return Container(
@@ -162,6 +163,8 @@ class LoginForm extends StatelessWidget {
       ),
     );
   }
+
+
 
   /// Retourne le message d'erreur sur le champ nom d'utilisateur
   String getUsernameErrorMessage(LoginCommandUsernameError error) {

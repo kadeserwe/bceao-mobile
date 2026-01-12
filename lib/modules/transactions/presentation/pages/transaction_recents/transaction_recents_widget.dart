@@ -45,6 +45,18 @@ class TransactionRecentsWidget extends StatelessWidget {
           if (state is TransactionRecentsListState ||
               state is TransactionRecentsLoadingState) {
             List<Transaction> transactions = state.transactions.data;
+            print("--------state.transactions.data+++++++++++++++");
+          //  print(state.transactions.data);
+            print("+++++++++++state.transactions.data+++++++++++++++");
+            state.transactions.data.forEach((element) {
+      print("--------forEach+++++++++++++++");
+      print(element.clientNom);
+      print(transactions.isEmpty);
+      print(transactions.isNotEmpty);
+      print("+++++++++++forEach.data+++++++++++++++");
+                  });
+
+
             // Si la liste est vide, n'affiche rien
             if (transactions.isEmpty) {
               return Container();
@@ -78,15 +90,22 @@ class TransactionRecentsWidget extends StatelessWidget {
                     shrinkWrap: true,
                     itemBuilder: (context, index) => TransactionListItemWidget(
                       transaction: transactions[index],
+
                     ),
                   ),
 
                   // Tout afficher Btn s'il reste d'autres éléments à afficher
                   if (state.transactions.meta.total > transactions.length) ...[
+
                     const SizedBox(height: 12),
                     TextButton(
                       onPressed: () {
                         AppRouter.push(context, AppRouter.transactionSearch);
+                        print("*********************state.transactions.data+++++++++++++++");
+                        print(state.transactions);
+                        print(state.transactions.data);
+                        print("++++++*******+++++state.transactions.data+++++++++++++++");
+                        print(transactions);
                       },
                       child: Text(traductions.transactionsSeeAll),
                     ),

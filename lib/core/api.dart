@@ -30,6 +30,7 @@ class Api {
 
     String apiUrl = const String.fromEnvironment("API_URL");
     logger.i("API URL $apiUrl");
+    print("+++++++++++URL +++++++++++++++  : $apiUrl");
     url = apiUrl;
 
     // Créer l'instance Dio

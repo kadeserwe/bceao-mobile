@@ -333,5 +333,25 @@
   "compteDetailsPagePopupDeleteAliasSubTitle": "If you confirm the deletion of your alias, this action will be irreversible. Your alias will be completely removed from our system, and other users will no longer be able to make payments to you or find you using this alias.\nPlease note that you will also lose all associated data with the alias, including payment history and related information records.",
   "compteDetailsPagePopupDeleteAliasBtnConfirmer": "Delete Alias",
   "compteDetailsPagePopupDeleteAliasBtnAnnuler": "Cancel",
-  "compteDetailsPagePopupDeleteAliasErrorMsg": "Deleting your alias failed. Please try again later."
+  "compteDetailsPagePopupDeleteAliasErrorMsg": "Deleting your alias failed. Please try again later.",
+  "economieDescription": "Reach your",
+  "economieDescription1": "financed objectives",
+  "boutonNouveau": "New",
+  "economieTitlle": "Choose how to organize your savings",
+  "economieSubtitle": "Choose an option",
+  "economieTitlle1": "Piggy bank",
+  "economieTitlle2": "Group piggy bank",
+  "economieTitlle3": "Tontine",
+  "economieSubtitle1":"Put some money aside",
+  "economieSubtitle2": "Invite your contacts and achieve your goals",
+  "economieSubtitle3": "Create  tontine",
+  "tireliretitle": "Personalize",
+  "boutonVacances": "Vacance",
+  "boutonEpargene": "Savings",
+  "boutonCadeau": "Gift",
+  "boutonJourpluvieux": "Rainy day",
+  "boutonEducation": "Education",
+  "boutonAddTirelire": "addition",
+  "boutonRetraitTirelire": "withdrawal"
+
 }

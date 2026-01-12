@@ -30,6 +30,7 @@ class _LoginPageWebViewState extends State<LoginPageWebView> {
     //
     super.initState();
     //
+    print('++++++++++++++++ logger ++++++++++++++++++++');
     logger.i('CREATION DE GRANT');
 
     // URL du server d'auth

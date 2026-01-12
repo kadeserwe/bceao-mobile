@@ -77,6 +77,17 @@ class Images {
   static const String homeFooterQrcode = 'assets/icons/qrcode.png';
   static const String homeFooterTransfer = 'assets/icons/transfer.png';
 
+  //  Economies
+  static const String economieImage = 'assets/images/economie.png';
+  static const String economiePerson = 'assets/icons/person.png';
+  static const String economieUserGroup = 'assets/icons/usergroup.png';
+  static const String tirelireImage = 'assets/images/tirelire.png';
+  static const String tirelirePersoImage ='assets/images/tirelirePersoImage.png';
+  static const String tirelireRetraitImage ='assets/images/envoie.png';
+  static const String tirelireAjoutImage  ='assets/images/telecharge.png';
+  static const String tirelireCroixImage  ='assets/images/croix.png';
+  static const String arrowImage  ='assets/images/arrow.png';
+
   // Home page - More menu
   static const String homeMoreFindSubscription =
       'assets/icons/find_subscription.png';
@@ -110,6 +121,7 @@ class Images {
 
   // Transactions
   static const String transactionAvatar = 'assets/images/avatar.png';
+  static const String transactionAvatar2 = 'assets/images/avatar2.png';
   static const String iconTransactionSendByAlias = 'assets/icons/alias.png';
   static const String iconTransactionSendByIban = 'assets/icons/bank.png';
   static const String iconTransactionSendByOthr =

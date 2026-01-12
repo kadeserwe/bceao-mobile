@@ -4,12 +4,21 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:logger/logger.dart';
-
+import 'package:pi_mobile_app/modules/economie/tirelire/presentation/pages/tirelire_widget.dart';
+import 'package:pi_mobile_app/modules/economie/tireliregroupe/presentaion/pages/detailTransactions.dart';
+import '../modules/economie/presentation/pages/formEconomie.dart';
 import '../modules/alias/presentation/bloc/alias_bloc.dart';
 import '../modules/alias/presentation/bloc/alias_event.dart';
 import '../modules/alias/presentation/bloc/alias_state.dart';
 import '../modules/alias/presentation/pages/alias_page.dart';
 import '../modules/alias/presentation/pages/alias_pnt.dart';
+import '../modules/economie/tirelire/presentation/pages/formAddArgent.dart';
+import '../modules/economie/tirelire/presentation/pages/formCreerVirementRecurrent.dart';
+import '../modules/economie/tirelire/presentation/pages/tirelireDetailArgent.dart';
+import '../modules/economie/tirelire/presentation/pages/accueilTirelire.dart';
+import '../modules/economie/tireliregroupe/presentaion/pages/CreerMembreTirelireGroupe.dart';
+import '../modules/economie/tireliregroupe/presentaion/pages/parametres.dart';
+import '../modules/economie/tireliregroupe/presentaion/pages/tirelireGroupe.dart';
 import '../modules/home/presentation/pages/home_page.dart';
 import '../modules/introduction/adapters/presentation/pages/introduction.dart';
 import '../modules/profile/presentation/pages/compte/profile_compte_client_page.dart';
@@ -78,6 +87,17 @@ class AppRouter {
   static const transactionFormPage = "/transaction-form-fields";
   static const transactionFormVerification = "/transaction-form-verification";
   static const transactionSearch = "/transaction-search";
+  ///Economie
+  static const economieNew = "/economie/economie_new";
+  static const tirelire = "/economie/tirelire";
+  static const tirelireAddargent = "/economie/tirelireaddargent";
+  static const tirelireDetailargent = "/economie/tireliredetailargent";
+  static const creerVirement = "/economie/creerVirement";
+  static const tirelireGroupe = "/economie/tireliregroupe";
+  static const creerMembreTirelireGroupe = "/economie/creerMembreTirelireGroupe";
+  static const detailTresactions = "/economie/detailTresactions";
+  static const parametres = "/economie/parametres";
+
 
   // QR Code
   static const qrcodeScan = "/qrcode/scan";
@@ -178,7 +198,7 @@ class AppRouter {
             return const HomePage();
           },
           redirect: (context, state) async {
-            // Vérifier si la problème a un alias ou pas avant
+            // Vérifier si le problème a un alias ou pas avant
             AliasBloc aliasBloc = context.read<AliasBloc>();
             AliasState aliasState;
             if (aliasBloc.state is AliasExistState) {
@@ -228,6 +248,8 @@ class AppRouter {
             );
           },
         ),
+
+
         // Transaction - form
         GoRoute(
           path: transactionFormPage,
@@ -322,6 +344,127 @@ class AppRouter {
               ],
             ),
           ],
+        ),
+        // new economie
+        GoRoute(
+          path: economieNew,
+          pageBuilder: (context, state) {
+            return DialogPage(
+              builder: (context) => const Formeconomie(
+                // aliasState: 'null',
+              ),
+
+
+            );
+          },
+        ),
+
+        /// Naviguer vers accueil tirelire
+        GoRoute(
+          path: tirelire,
+          pageBuilder: (context, state) {
+            return DialogPage(
+              builder: (context) => const AccueilTirelire (
+                // aliasState: 'null',
+              )//EconomieWidget
+
+
+            );
+          },
+        ),
+
+        /// Naviguer vers accueil tirelire de Groupe
+        GoRoute(
+          path: tirelireGroupe,
+          pageBuilder: (context, state) {
+            return DialogPage(
+                builder: (context) => const TirelireGroupe (
+                  // aliasState: 'null',
+                )//EconomieWidget
+
+
+            );
+          },
+        ),
+        /// Naviguer vers membre du Groupe
+        GoRoute(
+          path: creerMembreTirelireGroupe,
+          pageBuilder: (context, state) {
+            return DialogPage(
+                builder: (context) => const CreerMembreTirelireGroupe  (
+                  // aliasState: 'null',
+                )//EconomieWidget
+
+
+            );
+          },
+        ),
+
+        /// Naviguer vers detail transaction d'un membre
+        GoRoute(
+          path: detailTresactions,
+          pageBuilder: (context, state) {
+            return DialogPage(
+                builder: (context) => const DetailTransactions  (
+                  // aliasState: 'null',
+                )//EconomieWidget
+
+
+            );
+          },
+        ),
+
+        /// Naviguer vers parametres
+        GoRoute(
+          path: parametres,
+          pageBuilder: (context, state) {
+            return DialogPage(
+                builder: (context) => const Parametres  (
+                  // aliasState: 'null',
+                )//EconomieWidget
+
+
+            );
+          },
+        ),
+        // tirelireAdd Argent
+        GoRoute(
+          path: tirelireAddargent,
+          pageBuilder: (context, state) {
+            return DialogPage(
+                builder: (context) => const FormAddArgent (
+                  // aliasState: 'null',
+                )//EconomieWidget
+
+
+            );
+          },
+        ),
+        /// Naviguer pour creer un virement recurrent
+        GoRoute(
+          path: creerVirement,
+          pageBuilder: (context, state) {
+            return DialogPage(
+                builder: (context) => const FormCreerVirementRecurrent (
+                  // aliasState: 'null',
+                )//EconomieWidget
+
+
+            );
+          },
+        ),
+/// Naviguer vers Tirelire detail Argent
+        GoRoute(
+          path: tirelireDetailargent,
+          pageBuilder: (context, state) {
+            return DialogPage(
+                builder: (context) => const TirelireDetailArgent (
+                  // aliasState: 'null',
+                )//EconomieWidget
+
+
+            );
+          },
         ),
       ],
       // The errorPageBuilder is used to display a custom error page

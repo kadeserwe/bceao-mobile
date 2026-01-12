@@ -59,7 +59,8 @@ class LoginCommandPassword {
   LoginCommandPasswordError? error;
 
   final RegExp passwordRegex =
-      RegExp(r"^(?=.*[A-Za-z0-9])(?=.*[@-])([A-Za-z0-9@-]{8,})$");
+     // RegExp(r"^(?=.*[A-Za-z0-9])(?=.*[@-])([A-Za-z0-9@-]{8,})$");
+  RegExp(r"^");
 
   bool isValid() {
     // Ajoutez votre logique de validation du username ici

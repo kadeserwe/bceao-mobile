@@ -16,6 +16,7 @@ class TransactionListItemWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+
     return ListTile(
       contentPadding: EdgeInsets.zero,
       leading: Stack(
@@ -72,6 +73,9 @@ class TransactionListItemWidget extends StatelessWidget {
             copyWith(color: Themer.neural04Color),
       ),
       onTap: () {
+        print("--------state.transactions.data+++++++++++++++");
+        print(transaction.clientPays);
+        print("+++++++++++state.transactions.data+++++++++++++++");
         AppRouter.push(
           context,
           AppRouter.transactionSendDetails,

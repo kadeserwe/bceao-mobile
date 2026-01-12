@@ -23,6 +23,7 @@ class CtaWidget extends StatelessWidget {
         FloatingActionButton(
           onPressed: action,
           elevation: 0,
+
           heroTag: label,
           child: icon ??
               ImageIcon(

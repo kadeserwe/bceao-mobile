@@ -27,6 +27,10 @@ class Themer {
 
   /// Couleur neural 01
   static const Color neural01Color = Color(0xFFE6E4E2);
+  /// Couleur neural 0
+  static const Color neural0Color = Color (0xFFF4F4F4);
+  /// Couleur neural
+  static const Color neuralColor = Color (0xFFFAFAFA);
 
   /// Couleur neural 02
   static const Color neural02Color = Color(0xFFBDBDBB);

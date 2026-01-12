@@ -10,8 +10,7 @@ import '../../../ports/input/transaction_input_port.dart';
 import 'transaction_recents_event.dart';
 import 'transaction_recents_state.dart';
 
-class TransactionRecentsBloc
-    extends Bloc<TransactionRecentsEvent, TransactionRecentsState> {
+class TransactionRecentsBloc extends Bloc<TransactionRecentsEvent, TransactionRecentsState> {
   //
   final logger = Logger();
 
